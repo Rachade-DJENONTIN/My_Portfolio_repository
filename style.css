@@ -1,0 +1,73 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f7f9fb;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #0055aa;
+  color: white;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+section {
+  padding: 2rem;
+  max-width: 800px;
+  margin: auto;
+}
+
+.intro {
+  text-align: center;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.projets h2 {
+  color: #0055aa;
+  border-bottom: 2px solid #0055aa;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.carte {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  transition: transform 0.2s ease;
+}
+
+.carte:hover {
+  transform: scale(1.02);
+}
+
+.carte h3 {
+  color: #0055aa;
+}
+
+a {
+  display: inline-block;
+  margin-top: 0.5rem;
+  color: white;
+  background-color: #0055aa;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+a:hover {
+  background-color: #003d80;
+}
+
+footer {
+  text-align: center;
+  background-color: #eee;
+  padding: 1rem;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+}
